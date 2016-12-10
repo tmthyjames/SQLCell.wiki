@@ -1,1 +1,1 @@
-Bringing the power of IPython, Javascript, and SQL, SQLCell is a Jupyter Notebook extension allowing the user to execute multi-threaded queries via an simple, intuitive UI.
+Bringing the power of IPython, Javascript, and SQL, SQLCell is a Jupyter Notebook extension allowing the user to execute multi-threaded queries via an simple, intuitive UI. And SQLCell now supports `pg_dump` and `psql` commands.
